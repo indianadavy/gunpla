@@ -1,0 +1,140 @@
+{
+  "recommendations": {
+    "panel-lining": {
+      "required": [
+        {
+          "tool": "Panel line accent or Gundam marker",
+          "reason": "Essential for bringing out detail",
+          "alternatives": ["Tamiya Panel Line Accent", "Gundam Marker Pour Type", "Citadel Shade wash"]
+        },
+        {
+          "tool": "Cotton swabs or makeup sponges",
+          "reason": "For cleanup",
+          "alternatives": ["Q-tips", "Makeup wedges", "Lint-free cloth"]
+        }
+      ],
+      "recommended": [
+        {
+          "tool": "Enamel thinner",
+          "reason": "For cleanup and fixing mistakes",
+          "alternatives": ["Tamiya X-20", "Zippo lighter fluid"]
+        }
+      ]
+    },
+    "decals": {
+      "required": [
+        {
+          "tool": "Decal setter",
+          "reason": "Helps decals conform to surface",
+          "alternatives": ["Mr. Mark Setter", "Micro Set"]
+        },
+        {
+          "tool": "Decal softer",
+          "reason": "Melts decals onto curved surfaces",
+          "alternatives": ["Mr. Mark Softer", "Micro Sol"]
+        }
+      ],
+      "recommended": [
+        {
+          "tool": "Gloss coat",
+          "reason": "Smooth surface for decals to adhere",
+          "alternatives": ["Mr. Color GX100", "Pledge Floor Gloss", "Tamiya Clear"]
+        },
+        {
+          "tool": "Tweezers",
+          "reason": "Precise decal placement",
+          "alternatives": ["Fine tip tweezers", "Decal tweezers"]
+        }
+      ]
+    },
+    "top-coat": {
+      "required": [
+        {
+          "tool": "Top coat spray or airbrush setup",
+          "reason": "Seals and protects finish",
+          "alternatives": ["Mr. Super Clear (spray)", "Vallejo Mecha Varnish (airbrush)", "Tamiya Clear (airbrush)"]
+        }
+      ],
+      "recommended": [
+        {
+          "tool": "Respirator mask",
+          "reason": "Safety for lacquer top coats",
+          "alternatives": ["3M respirator with organic vapor cartridge"]
+        },
+        {
+          "tool": "Well-ventilated area or spray booth",
+          "reason": "Lacquer fumes are toxic",
+          "alternatives": ["Portable spray booth", "Outdoors", "Open garage"]
+        }
+      ]
+    },
+    "painting": {
+      "required": [
+        {
+          "tool": "Airbrush or spray cans",
+          "reason": "Even coat application",
+          "alternatives": ["Hand brush for small details"]
+        },
+        {
+          "tool": "Primer",
+          "reason": "Paint adhesion and surface prep",
+          "alternatives": ["Mr. Surfacer 1000", "Tamiya Fine Surface Primer", "Vallejo Mecha Primer"]
+        }
+      ],
+      "recommended": [
+        {
+          "tool": "Paint mixing cups and stirrers",
+          "reason": "Consistent paint ratios",
+          "alternatives": ["Graduated droppers", "Disposable cups"]
+        },
+        {
+          "tool": "Masking tape",
+          "reason": "Clean paint lines",
+          "alternatives": ["Tamiya masking tape", "Blue painter's tape"]
+        }
+      ]
+    },
+    "weathering": {
+      "required": [
+        {
+          "tool": "Weathering pigments or washes",
+          "reason": "Create realistic wear and dirt effects",
+          "alternatives": ["Tamiya Weathering Master", "AK Interactive pigments", "Oil paints"]
+        }
+      ],
+      "recommended": [
+        {
+          "tool": "Makeup sponges or brushes",
+          "reason": "Apply and blend weathering effects",
+          "alternatives": ["Stippling sponges", "Old brushes", "Cotton swabs"]
+        },
+        {
+          "tool": "Enamel thinner",
+          "reason": "Thin washes and clean up",
+          "alternatives": ["White spirits", "Odorless thinner"]
+        }
+      ]
+    },
+    "scribing": {
+      "required": [
+        {
+          "tool": "Scribing tool or chisel",
+          "reason": "Cut new panel lines",
+          "alternatives": ["BMC chisel", "Madworks chisel", "DSPIAE chisel"]
+        },
+        {
+          "tool": "Metal ruler or template",
+          "reason": "Guide for straight lines",
+          "alternatives": ["Stainless steel ruler", "Panel line template"]
+        }
+      ],
+      "recommended": [
+        {
+          "tool": "Scribing tape",
+          "reason": "Prevents tool from slipping",
+          "alternatives": ["Tamiya masking tape", "Low-tack tape"]
+        }
+      ]
+    }
+  }
+}

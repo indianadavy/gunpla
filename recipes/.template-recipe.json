@@ -1,0 +1,36 @@
+{
+  "id": "recipe-XXX",
+  "name": "Recipe Name",
+  "created_date": "YYYY-MM-DD",
+  "target_color_ref": "references/colors/{reference-id}",
+  "description": "Brief description of the color and purpose",
+  "recipe": {
+    "paints": [
+      {
+        "paint_id": "brand-code",
+        "parts": 1,
+        "notes": "Base color"
+      },
+      {
+        "paint_id": "brand-code-2",
+        "parts": 0.5,
+        "notes": "For tone adjustment"
+      }
+    ],
+    "mixing_instructions": "Mix paints thoroughly, add thinner gradually",
+    "thinner_ratio": "1:1 paint to thinner",
+    "thinner_type": "Tamiya X-20A / Mr. Color Leveling Thinner / etc",
+    "airbrush_psi": 15,
+    "airbrush_notes": "Multiple thin coats, 6-8 inches distance"
+  },
+  "test_results": {
+    "matches_reference": true,
+    "adjustments_made": "Any modifications from original recipe",
+    "coverage": "Excellent / Good / Fair",
+    "drying_time_minutes": 15,
+    "coats_needed": 2,
+    "photos": ["references/colors/{reference-id}/test-result.jpg"]
+  },
+  "used_in_kits": ["kit-id-1", "kit-id-2"],
+  "notes": "Additional notes about the recipe, tips, or variations"
+}

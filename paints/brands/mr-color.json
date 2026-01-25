@@ -1,0 +1,50 @@
+{
+  "brand": "Mr. Color (Mr. Hobby / GSI Creos)",
+  "description": "Japanese manufacturer of lacquer and acrylic paints, known for excellent finish and durability",
+  "paint_lines": {
+    "Mr_Color": {
+      "name": "Mr. Color",
+      "base_type": "lacquer",
+      "finish": "gloss",
+      "container_sizes_ml": [10, 50],
+      "thinner": "Mr. Color Thinner or Mr. Color Leveling Thinner",
+      "notes": "Lacquer-based, requires proper ventilation. Excellent finish and durability. Dries fast."
+    },
+    "Mr_Color_GX": {
+      "name": "Mr. Color GX",
+      "base_type": "lacquer",
+      "finish": "gloss",
+      "container_sizes_ml": [18, 50],
+      "thinner": "Mr. Color Thinner or Mr. Color Leveling Thinner",
+      "notes": "Super smooth finish, designed for metallic and special colors"
+    },
+    "Aqueous_Hobby_Color": {
+      "name": "Aqueous Hobby Color",
+      "base_type": "acrylic",
+      "finish": "varies",
+      "container_sizes_ml": [10],
+      "thinner": "Mr. Aqueous Hobby Color Thinner or water",
+      "notes": "Water-based acrylic alternative to lacquer paints"
+    }
+  },
+  "common_colors": [
+    {"code": "C1", "name": "White", "line": "Mr. Color", "rgb": [245, 245, 245]},
+    {"code": "C2", "name": "Black", "line": "Mr. Color", "rgb": [10, 10, 10]},
+    {"code": "C3", "name": "Red", "line": "Mr. Color", "rgb": [238, 32, 77]},
+    {"code": "C4", "name": "Yellow", "line": "Mr. Color", "rgb": [255, 220, 60]},
+    {"code": "C5", "name": "Blue", "line": "Mr. Color", "rgb": [25, 90, 180]},
+    {"code": "C8", "name": "Silver", "line": "Mr. Color", "rgb": [180, 180, 185]},
+    {"code": "C61", "name": "Burnt Iron", "line": "Mr. Color", "rgb": [75, 70, 72]},
+    {"code": "C137", "name": "Character Flesh", "line": "Mr. Color", "rgb": [245, 200, 175]},
+    {"code": "GX100", "name": "Super Clear III", "line": "Mr. Color GX", "rgb": [255, 255, 255], "finish": "gloss", "notes": "Clear gloss coat"},
+    {"code": "GX112", "name": "Super Smooth Clear", "line": "Mr. Color GX", "rgb": [255, 255, 255], "finish": "gloss", "notes": "Ultra-smooth clear coat"},
+    {"code": "H1", "name": "White", "line": "Aqueous Hobby Color", "rgb": [245, 245, 245]},
+    {"code": "H2", "name": "Black", "line": "Aqueous Hobby Color", "rgb": [10, 10, 10]}
+  ],
+  "safety": {
+    "lacquer_warning": "Mr. Color lacquer paints produce toxic fumes. ALWAYS use in well-ventilated area with respirator mask with organic vapor cartridges. Not suitable for indoor use without proper ventilation.",
+    "recommended_respirator": "3M 6200 or similar with organic vapor cartridges (60921 or equivalent)",
+    "ventilation": "Spray booth or outdoor use recommended"
+  },
+  "notes": "Lacquer paints dry very fast (10-15 minutes touch dry). Thin 1:1 to 1:1.5 with Mr. Color Leveling Thinner for airbrush. Extremely durable finish. Can be applied over fully cured acrylic primers."
+}

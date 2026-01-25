@@ -1,0 +1,21 @@
+# Claude Code
+.claude/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Temp files
+*.tmp
+*.swp
+*~
+
+# Large images (optional - user decides)
+# references/colors/*/photo.jpg
+
+# Private notes
+notes/private/
+
+# Build artifacts
+scripts/*/bin/
+scripts/*/*.exe
