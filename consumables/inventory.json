@@ -1,4 +1,19 @@
 {
-  "consumables": [],
+  "consumables": [
+    {
+      "id": "mr-color-flat-base-30",
+      "name": "Mr. Color Flat Base Standard",
+      "category": "additive",
+      "type": "lacquer",
+      "brand": "Mr. Hobby",
+      "code": "30",
+      "quantity_ml": 10,
+      "container_size_ml": 10,
+      "purchase_date": "2024-12-25",
+      "status": "in-stock",
+      "compatible_with": ["mr-color", "gundam-color"],
+      "notes": "~1 month old. Mix with gloss paints to convert to flat/matte finish. Typically mixed at 10-30% ratio."
+    }
+  ],
   "last_updated": "2025-01-25"
 }
