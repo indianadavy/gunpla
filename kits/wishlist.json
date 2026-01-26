@@ -1,4 +1,49 @@
 {
-  "wishlist": [],
+  "wishlist": [
+    {
+      "id": "rg-sazabi",
+      "name": "RG Sazabi",
+      "grade": "Real Grade",
+      "scale": "1/144",
+      "manufacturer": "Bandai",
+      "priority": "medium",
+      "estimated_price": 65,
+      "notes": "",
+      "added_date": "2025-01-25"
+    },
+    {
+      "id": "rg-wing-gundam-zero-ew",
+      "name": "RG Wing Gundam Zero EW",
+      "grade": "Real Grade",
+      "scale": "1/144",
+      "manufacturer": "Bandai",
+      "priority": "medium",
+      "estimated_price": 35,
+      "notes": "",
+      "added_date": "2025-01-25"
+    },
+    {
+      "id": "hg-ground-type-gundam",
+      "name": "HG Gundam Ground Type",
+      "grade": "High Grade",
+      "scale": "1/144",
+      "manufacturer": "Bandai",
+      "priority": "medium",
+      "estimated_price": 20,
+      "notes": "08th MS Team",
+      "added_date": "2025-01-25"
+    },
+    {
+      "id": "rg-gundam-mk-ii",
+      "name": "RG Gundam Mk-II",
+      "grade": "Real Grade",
+      "scale": "1/144",
+      "manufacturer": "Bandai",
+      "priority": "medium",
+      "estimated_price": 35,
+      "notes": "Available in AEUG (white/red/blue) or Titans (dark blue) versions",
+      "added_date": "2025-01-25"
+    }
+  ],
   "last_updated": "2025-01-25"
 }
