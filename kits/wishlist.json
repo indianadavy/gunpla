@@ -88,6 +88,29 @@
       "estimated_price": 35,
       "notes": "Mobile Suit Crossbone Gundam",
       "added_date": "2025-01-26"
+    },
+    {
+      "id": "hg-kampfer",
+      "name": "HG Kampfer",
+      "grade": "High Grade",
+      "scale": "1/144",
+      "manufacturer": "Bandai",
+      "priority": "medium",
+      "estimated_price": 25,
+      "notes": "Mobile Suit Gundam 0080: War in the Pocket",
+      "added_date": "2025-01-26"
+    },
+    {
+      "id": "hg-rx78nt1-alex",
+      "name": "HG Gundam NT-1 Alex",
+      "grade": "High Grade",
+      "scale": "1/144",
+      "manufacturer": "Bandai",
+      "model_number": "RX-78NT-1",
+      "priority": "medium",
+      "estimated_price": 25,
+      "notes": "Mobile Suit Gundam 0080: War in the Pocket",
+      "added_date": "2025-01-26"
     }
   ],
   "last_updated": "2025-01-26"
