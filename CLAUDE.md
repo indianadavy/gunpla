@@ -22,11 +22,7 @@ This is a **Gunpla Management System** - a data-driven inventory and tracking sy
 - Status values: "in-stock", "low"
 - Base types: "acrylic", "lacquer"
 - Paint lines: Tamiya (X, XF), Vallejo (Model Color, Model Air, Panzer Aces), Mr. Color, Ray Studio
-
-**paints/brands/*.json**
-- Reference data for paint brands (Tamiya, Vallejo, Mr. Color)
-- Contains standard color codes, RGB values, thinning ratios, safety notes
-- Used for looking up paint metadata when adding to inventory
+- All paint metadata stored directly in inventory (no separate brand reference files)
 
 **consumables/inventory.json**
 - Thinners, retarders, primers, panel line accent, weathering products, decal solutions, Gundam markers
@@ -60,11 +56,10 @@ This is a **Gunpla Management System** - a data-driven inventory and tracking sy
 
 When user says "I bought [paint/tool/consumable]":
 1. Read the appropriate inventory JSON file
-2. Add new entry with proper schema structure
-3. Use brand reference files (paints/brands/*.json) to populate metadata
-4. Ask user for missing details (purchase date, quantity, etc.)
-5. Update `last_updated` field to current date
-6. Commit changes with descriptive message
+2. Add new entry with proper schema structure (all metadata stored directly)
+3. Ask user for missing details (purchase date, quantity, etc.)
+4. Update `last_updated` field to current date
+5. Commit changes with descriptive message
 
 ### Updating Kit Status
 

@@ -32,11 +32,7 @@ gunpla/
 ├── README.md                          # This file
 ├── .gitignore                         # Excluded files
 ├── paints/
-│   ├── inventory.json                 # Your paint collection
-│   └── brands/                        # Brand reference data
-│       ├── tamiya.json
-│       ├── vallejo.json
-│       └── mr-color.json
+│   └── inventory.json                 # Your paint collection
 ├── consumables/
 │   └── inventory.json                 # Thinners, top coats, etc.
 ├── tools/

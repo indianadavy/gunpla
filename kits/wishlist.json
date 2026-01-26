@@ -111,6 +111,18 @@
       "estimated_price": 25,
       "notes": "Mobile Suit Gundam 0080: War in the Pocket",
       "added_date": "2025-01-26"
+    },
+    {
+      "id": "rg-hi-nu-gundam",
+      "name": "RG Hi-ν Gundam",
+      "grade": "Real Grade",
+      "scale": "1/144",
+      "manufacturer": "Bandai",
+      "model_number": "RX-93-ν",
+      "priority": "medium",
+      "estimated_price": 65,
+      "notes": "Mobile Suit Gundam: Char's Counterattack - Beltorchika's Children",
+      "added_date": "2025-01-26"
     }
   ],
   "last_updated": "2025-01-26"
