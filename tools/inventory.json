@@ -1,4 +1,29 @@
 {
-  "tools": [],
+  "tools": [
+    {
+      "id": "craft911-pin-vise",
+      "name": "Craft911 Precision Pin Vise with Drill Bits",
+      "category": "drilling",
+      "brand": "Craft911",
+      "quality": "standard",
+      "purchase_date": null,
+      "price": null,
+      "status": "owned",
+      "condition": "excellent",
+      "notes": "Precision pin vise with drill bit set sizes #61 to #80. For drilling small holes for custom details, LED installations, and modifications."
+    },
+    {
+      "id": "scriber-tool",
+      "name": "Panel Line Scriber Tool with Multiple Widths",
+      "category": "scribing",
+      "brand": null,
+      "quality": "standard",
+      "purchase_date": null,
+      "price": null,
+      "status": "owned",
+      "condition": "excellent",
+      "notes": "Scriber tool with different width blades for cutting custom panel lines. Currently being used on RX-78-2 Entry Grade build."
+    }
+  ],
   "last_updated": "2025-01-25"
 }
