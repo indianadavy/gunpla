@@ -886,14 +886,14 @@
       "notes": "~2 years old, purchased from resale. Model Air - optimized for airbrush, use straight from bottle."
     },
     {
-      "id": "vallejo-71078",
+      "id": "vallejo-71012",
       "brand": "Vallejo",
       "line": "Model Air",
-      "name": "Wood",
-      "code": "71.078",
+      "name": "Dark Green",
+      "code": "71.012",
       "base_type": "acrylic",
       "finish": "matte",
-      "rgb": [150, 110, 75],
+      "rgb": [55, 75, 50],
       "quantity_ml": 17,
       "container_size_ml": 17,
       "purchase_date": "2024-01-25",
