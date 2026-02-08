@@ -12,18 +12,6 @@
       "added_date": "2025-01-25"
     },
     {
-      "id": "rg-wing-gundam-zero",
-      "name": "RG Wing Gundam Zero",
-      "grade": "Real Grade",
-      "scale": "1/144",
-      "manufacturer": "Bandai",
-      "model_number": "#43",
-      "priority": "medium",
-      "estimated_price": 35,
-      "notes": "RG #43 (TV version, not EW)",
-      "added_date": "2025-01-25"
-    },
-    {
       "id": "hg-ground-type-gundam",
       "name": "HG Gundam Ground Type",
       "grade": "High Grade",
@@ -54,28 +42,6 @@
       "priority": "medium",
       "estimated_price": 25,
       "notes": "From GQX",
-      "added_date": "2025-01-26"
-    },
-    {
-      "id": "hg-gundam-calibarn",
-      "name": "HG Gundam Calibarn",
-      "grade": "High Grade",
-      "scale": "1/144",
-      "manufacturer": "Bandai",
-      "priority": "medium",
-      "estimated_price": 30,
-      "notes": "Mobile Suit Gundam: The Witch from Mercury",
-      "added_date": "2025-01-26"
-    },
-    {
-      "id": "rg-tallgeese",
-      "name": "RG Tallgeese",
-      "grade": "Real Grade",
-      "scale": "1/144",
-      "manufacturer": "Bandai",
-      "priority": "medium",
-      "estimated_price": 35,
-      "notes": "Mobile Suit Gundam Wing",
       "added_date": "2025-01-26"
     },
     {
@@ -123,7 +89,19 @@
       "estimated_price": 65,
       "notes": "Mobile Suit Gundam: Char's Counterattack - Beltorchika's Children",
       "added_date": "2025-01-26"
+    },
+    {
+      "id": "mg-kampfer",
+      "name": "MG Kämpfer",
+      "grade": "Master Grade",
+      "scale": "1/100",
+      "manufacturer": "Bandai",
+      "model_number": "MS-18E",
+      "priority": "medium",
+      "estimated_price": 50,
+      "notes": "Mobile Suit Gundam 0080: War in the Pocket",
+      "added_date": "2026-02-08"
     }
   ],
-  "last_updated": "2025-01-26"
+  "last_updated": "2026-02-08"
 }
